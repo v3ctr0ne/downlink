@@ -202,7 +202,7 @@ Please include:
 
 ## License
 
-No license has been chosen yet. Add a `LICENSE` file (MIT is a common choice for extensions) and name it here.
+[MIT](LICENSE)
 
 ## Acknowledgements
 
